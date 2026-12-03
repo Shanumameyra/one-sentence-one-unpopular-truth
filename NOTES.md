@@ -40,4 +40,7 @@ hal yang jarang diakui terang-terangan, dan padat untuk diulang dari ingatan.
 - Tanggal tes: 3 Des 2026 ~08:57 WIB.
 
 ## Repo GitHub
-(akan diisi setelah repo dibuat)
+- Repo: https://github.com/Shanumameyra/one-sentence-one-unpopular-truth
+- Commit: 90ca187fa22389b17b0fd8d791021ff37fe7402c (push 3 Des ~11:11 WIB, remote HEAD cocok)
+- About: homepage halaman bounty + topic makefun; README 3 badge live (HTTP 200); LICENSE SPDX MIT; .makefun/owner.json wallet 8Qhb…
+- Tes ulang finisher 3 Des ~11:11 WIB: 2 run byte-identik, sha256 40ec9228… (sama dengan builder)
